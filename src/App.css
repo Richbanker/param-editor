@@ -1,42 +1,34 @@
 #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  padding: clamp(16px, 5vw, 54px);
 }
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
+#root > div {
+  padding: 0 !important;
+  border: 1px solid #a87d94;
+  border-top: 6px solid #741e51;
+  background: #fff9f7;
+  box-shadow: 7px 7px 0 #e8cede;
 }
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
+#root h1 {
+  margin: 0;
+  padding: clamp(14px, 4vw, 30px);
+  color: #fff6f9;
+  background: #602044;
+  font: bold clamp(1.67rem, 5vw, 2.65rem)/1.12 Georgia, serif;
+  letter-spacing: -.025em;
 }
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+#root > div > div { padding: clamp(14px, 4vw, 30px) clamp(14px, 4vw, 30px) 0; }
+#root > div > div > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 9px;
+  border-bottom: 1px solid #e6d0dc;
+  padding-bottom: 11px;
 }
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
-}
+#root label { width: auto !important; color: #522841; overflow-wrap: anywhere; }
+#root input { width: 100%; min-width: 0; min-height: 43px; padding: 7px 10px; border: 1px solid #aa7891; background: #fff; color: #372734; }
+#root button { min-height: 44px; margin: 10px clamp(14px, 4vw, 30px) 24px !important; padding: 8px 17px; color: #fff; background: #741e51; border: 1px solid #741e51; font-weight: 700; cursor: pointer; }
+#root button:hover { background: #54203f; }
+@media (max-width: 390px) { #root > div > div > div { grid-template-columns: minmax(0, 1fr); gap: 3px; } }
