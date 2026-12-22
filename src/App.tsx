@@ -28,13 +28,13 @@ function App() {
   };
 
   return (
-    <div style={{ padding: '20px' }}>
+    <main style={{ padding: '20px' }}>
       <h1>Редактор параметров</h1>
       <ParamEditor ref={editorRef} params={params} model={model} />
       <button onClick={handleSave} style={{ marginTop: '20px' }}>
         Сохранить
       </button>
-    </div>
+    </main>
   );
 }
 
